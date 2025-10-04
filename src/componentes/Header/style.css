@@ -1,0 +1,35 @@
+.header_nav {
+  display: flex;
+  justify-content: space-around;
+  margin: 0 auto;
+  width: 90%;
+  height: 7vh;
+  padding-top: 20px;
+  position: relative;
+}
+
+/* logo */
+.logo_nike {
+  width: 90px;
+  height: 50px;
+  background-color: transparent;
+}
+
+/* style nav */
+.lista_menu_style {
+  display: flex;
+  gap: 30px;
+  font-family: var(--fontheader);
+  font-weight: 700;
+  list-style: none;
+  font-size: 20px;
+  text-transform: capitalize;
+}
+
+.navegacao_menu a,
+.navegação_perfil a {
+  text-decoration: none;
+  color: inherit; /* Mantém a cor padrão do texto */
+  margin: 0; /* Remove margem */
+  padding: 0; /* Remove padding */
+}

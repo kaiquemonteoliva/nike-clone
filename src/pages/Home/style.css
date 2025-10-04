@@ -1,0 +1,88 @@
+.grid_ {
+  width: 100%;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center; /* Centraliza o filho */
+}
+
+.style_left_up {
+  width: 200px;
+  height: 200px;
+  background: linear-gradient(135deg, #e623bb 0%, #ff6ad5 50%, #ffb6e6 100%);
+  border-radius: 50%;
+  filter: blur(120px);
+  position: absolute;
+}
+
+.main {
+  width: 70%;
+  height: 70vh;
+  background: linear-gradient(90deg, #c0c0c0 0%, #d9d9d9 50%, #f0f0f0 100%);
+  box-shadow: 0 0 20px rgba(192, 192, 192, 0.6),
+    0 0 40px rgba(224, 224, 224, 0.5), 0 0 60px rgba(240, 240, 240, 0.4);
+  border-radius: 7px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.texto_chamada {
+  display: flex;
+  justify-content: center;
+  background-color: transparent;
+  text-transform: uppercase;
+  font-size: 160px;
+  font-family: var(--fontheader);
+  font-weight: 100;
+  position: absolute;
+  /* z-index: 2; */
+}
+
+.tenis_nike {
+  display: flex;
+  justify-content: center;
+  background-color: transparent;
+  /* position: relative; */
+  /* z-index: 1; */
+}
+
+.button_ {
+  position: absolute;
+  bottom: 15%;
+  left: 50%;
+  transform: translateX(-50%);
+  /* z-index: 3; Certifica que o botão fica na frente */
+
+  background-color: rgba(
+    230,
+    232,
+    170,
+    0.767
+  ); /* Ajuste a cor do fundo se necessário */
+  color: rgb(0, 0, 0);
+  text-transform: uppercase;
+  font-size: 30px;
+  font-family: var(--fontheader);
+  font-weight: 900;
+  padding: 10px 40px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.container > .button_ {
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+}
+
+.style_left_down {
+  width: 200px;
+  height: 200px;
+  background: linear-gradient(135deg, #ffd700 0%, #ffc300 50%, #ffa500 100%);
+  border-radius: 50%;
+  filter: blur(120px);
+  bottom: 10%;
+  position: absolute;
+}

@@ -1,0 +1,15 @@
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Georama:ital,wght@0,100..900;1,100..900&family=Lato:ital,wght@0,100;1,100&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  background-color: #f0f0f0;
+}
+
+:root {
+  --fontheader: "Lato", sans-serif;
+  --background: #f0f0f0;
+  --modalground: linear-gradient(90deg, #c0c0c0 0%, #d9d9d9 50%, #f0f0f0 100%);
+  --box-shadow: 0 0 20px rgba(192, 192, 192, 0.6),
+    0 0 40px rgba(224, 224, 224, 0.5), 0 0 60px rgba(240, 240, 240, 0.4);
+  --black: #000000;
+}

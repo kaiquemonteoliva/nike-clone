@@ -1,0 +1,284 @@
+main {
+  width: 100%;
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 90%;
+  height: 80vh;
+  background: linear-gradient(90deg, #c0c0c0 0%, #d9d9d9 50%, #f0f0f0 100%);
+  box-shadow: 0 0 20px rgba(192, 192, 192, 0.6),
+    0 0 40px rgba(224, 224, 224, 0.5), 0 0 60px rgba(240, 240, 240, 0.4);
+  border-radius: 7px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  z-index: 1;
+}
+
+.container .glass-card {
+  display: flex;
+  height: 80vh;
+  /* width: auto; */
+  justify-content: center;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 7px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px rgba(37, 37, 37, 0.25);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.glass-card:hover {
+  transform: scale(1.03);
+}
+
+/* Details of shoes text left up */
+.details {
+  display: flex;
+  justify-content: space-between;
+  background-color: transparent;
+  width: 100%;
+  margin: 0 auto;
+  padding-right: 30px;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  background-color: transparent;
+  width: auto;
+  padding-top: 7px;
+  padding-left: 20px;
+}
+
+span {
+  background-color: transparent;
+}
+
+.gender {
+  font-size: 25px;
+  color: var(--black);
+  font-family: var(--fontheader);
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.model_shoes {
+  font-size: 60px;
+  color: var(--black);
+  font-family: var(--fontheader);
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.description {
+  font-size: 20px;
+  color: var(--black);
+  font-family: var(--fontheader);
+  font-weight: 700;
+  max-width: 300px; /* Define uma largura máxima para quebra */
+  /* word-wrap: break-word; Faz com que palavras grandes sejam quebradas */
+  /* white-space: normal; Garante que o texto quebre normalmente */
+}
+
+.bubble-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+  background: transparent;
+}
+
+.bubble-wrapper .bubble {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px rgba(37, 37, 37, 0.25);
+  box-shadow: inset 0 -10px 20px rgba(0, 0, 0, 0.4),
+    0 8px 32px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+  z-index: 1;
+}
+
+/* Posições personalizadas */
+.bubble0 {
+  top: -20px;
+  left: 200px;
+  width: 60px;
+  height: 60px;
+}
+
+.bubble1 {
+  top: -50px;
+  left: 300px;
+  width: 90px;
+  height: 90px;
+}
+
+.bubble2 {
+  top: 70px;
+  right: 700px;
+  width: 146px;
+  height: 146px;
+}
+
+.bubble3 {
+  bottom: -50px;
+  left: 60%;
+  width: 60px;
+  height: 60px;
+}
+
+.bubble4 {
+  bottom: 30px;
+  right: 30%;
+  width: 146px;
+  height: 146px;
+}
+
+.bubble5 {
+  top: 100%;
+  left: 50%;
+  width: 80px;
+  height: 80px;
+}
+
+.grid_bubble {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  height: 70vh;
+  width: 90%;
+  background-color: transparent;
+  justify-content: center;
+}
+
+.grid_tenis {
+  display: flex;
+  flex-direction: column;
+  background: transparent;
+  align-items: center;
+  width: 70%;
+  position: relative;
+}
+
+.tenis {
+  display: flex;
+  justify-content: center;
+  background-color: transparent;
+  padding-top: 110px;
+  position: relative;
+  /* align-self: center; */
+  z-index: 4;
+  width: 650px;
+  /* height: 420px; */
+  transform: translateX(-700);
+  opacity: 0;
+}
+
+.box-shadow {
+  width: 600px;
+  height: 30;
+  display: flex;
+  justify-content: center;
+  background: linear-gradient(135deg, #000000 0%, #1a1a1a 50%, #2e2e2e 100%);
+  border-radius: 50%;
+  filter: blur(60px);
+  position: absolute;
+  bottom: 0;
+  top: 70%;
+  padding-bottom: 80px;
+  z-index: 2;
+}
+
+/* Layout para os tamanhos */
+.list_colum {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px; /* Aumentando o espaçamento entre as colunas de tamanhos */
+  background-color: transparent;
+  padding-right: 15px;
+  color: var(--black);
+  font-family: var(--fontheader);
+  text-transform: capitalize;
+  font-size: 30px;
+  font-weight: 600;
+}
+
+.button_compra {
+  width: 70px;
+  height: 50px;
+  border-radius: 10px;
+  background: var(--black);
+  color: #c0c0c0;
+  text-transform: capitalize;
+  font-size: 20px;
+}
+
+.size {
+  display: flex;
+  gap: 20px; /* Espaçamento entre os números dentro de cada linha */
+  list-style: none;
+  font-family: var(--fontheader);
+  font-size: 20px;
+  font-weight: 700;
+  z-index: 1;
+  background: transparent;
+}
+
+.size li {
+  border: 1px solid rgba(151, 151, 151, 0.4);
+  padding: 5px 5px; /* Espaçamento dentro da borda */
+  border-radius: 5px; /* Bordas arredondadas para um estilo mais suave */
+  text-align: center; /* Alinha o texto no centro */
+  width: 40px; /* Largura fixa para os itens */
+  z-index: 1;
+  background: transparent;
+}
+
+.size li:hover {
+  background-color: #333232; /* Cor de fundo ao passar o mouse */
+  color: #c0c0c0;
+}
+
+/* ...................... */
+
+/* Details of shoes text left down */
+.teste2 {
+  display: flex;
+  justify-content: space-between;
+  background-color: transparent;
+}
+/* 
+.texto2 {
+  background-color: rgb(233, 24, 24);
+  width: 50px;
+  height: 50px;
+}
+
+.tenis2 {
+  background-color: rgb(24, 233, 34);
+  width: 50px;
+  height: 50px;
+}
+
+.size2 {
+  background-color: rgb(233, 24, 233);
+  width: 50px;
+  height: 50px;
+} */
